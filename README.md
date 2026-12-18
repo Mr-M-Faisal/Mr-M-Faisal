@@ -11,117 +11,52 @@
 
 </div>
 
-<br/>
+## <img src="./assets/profile/about.svg" width="28" alt="" /> About Me
 
-## 👨‍💻 About Me
+I'm **Muhammad Faisal**, a final-year BS Software Engineering student at NUML in Faisalabad, Pakistan. I build full-stack web applications and work on the AWS infrastructure behind them. I'm especially interested in reliability and how to tell when a deployment affects a running service.
 
-I'm a final-year **Software Engineering (BSSE)** student at **NUML Faisalabad**. I love building real-time web apps and deploying them on **AWS**. My focus is full-stack development and cloud computing, and I'm always exploring new ideas.
+- **Building** Smart Safar with my final-year project team.
+- **Recently deployed** CloudPulse to monitor servers and web services.
+- **Exploring** Docker, Kubernetes and automated deployments.
+- **Open to** internships and entry-level roles in cloud engineering and DevOps.
 
-- 🎓 BSSE, NUML Faisalabad Campus
-- ☁️ Building and deploying on AWS (EC2, S3, Amplify, CloudFront)
-- 🌐 Full-stack web with React, Next.js, Node.js and MongoDB
-- 📱 Learning Android development
-- 🤝 **Open to internships and freelance work**
+## <img src="./assets/profile/skills.svg" width="28" alt="" /> Technical Skills
 
-<br/>
-
-## 🛠️ Tech Stack
-
-**Frontend**
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Databases**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/-Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/-SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-
-**Cloud & Tools**
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-**Languages**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**AWS services:** EC2 · S3 · Amplify · Elastic Beanstalk · IAM · CloudFront
-
-<br/>
-
-## 🌱 Currently Learning
-
-| | Topic | Status |
-|:-:|---|---|
-| 🐳 | Docker & containers | In progress |
-| ⚙️ | CI/CD with GitHub Actions | In progress |
-| 🏗️ | Infrastructure as Code (Terraform) | Planned |
-| 📱 | Android development | Exploring |
-
-<br/>
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🚌 Smart Safar
-*Final Year Project*
-
-Transit tracking web app for Faisalabad: routes, stops, bus availability, live map and seat booking.
-
-`Next.js` `Node.js` `Socket.IO` `MongoDB` `AWS`
-
-[**🔗 Live Demo**](https://main.dzixuixoy06km.amplifyapp.com/)
-
-</td>
-<td width="33%" valign="top">
-
-### 💼 Developer Portfolio
-*Personal website*
-
-Skills, projects, DevOps learning roadmap and contact details, with a custom dark theme.
-
-`React` `TypeScript` `Tailwind` `AWS Amplify`
-
-[**🔗 Live Site**](https://main.d2k5cz6lsvlz9o.amplifyapp.com/)
-
-</td>
-<td width="33%" valign="top">
-
-### ☕ Cafe Nova
-*Cafe website (prototype)*
-
-Menu, hi-tea buffet, gallery, location and a reservation-request form for a Faisalabad cafe.
-
-`Web` `Responsive UI` `Vercel`
-
-[**🔗 Live Site**](https://cafe-nova-pi.vercel.app/)
-
-</td>
-</tr>
-</table>
-
-<br/>
+| | Area | Technologies |
+|:--:|:--|:--|
+| <img src="https://skillicons.dev/icons?i=js" width="40" alt="JavaScript" /> | **Languages** | JavaScript, C++ |
+| <img src="https://skillicons.dev/icons?i=react" width="40" alt="React" /> | **Frontend** | Next.js, React.js, HTML5, CSS3 |
+| <img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js" /> | **Backend** | Node.js, Express.js, REST APIs, Socket.IO |
+| <img src="https://skillicons.dev/icons?i=mongodb" width="40" alt="MongoDB" /> | **Databases** | MongoDB, MongoDB Atlas |
+| <img src="https://skillicons.dev/icons?i=aws" width="40" alt="AWS" /> | **Cloud & hosting** | Amazon Web Services (AWS) · EC2, S3, Elastic Beanstalk, Amplify, CloudFront, IAM · Vercel, Render |
+| <img src="https://skillicons.dev/icons?i=git" width="40" alt="Git" /> | **DevOps** | Git, GitHub, CI/CD pipelines, AWS CodePipeline, AWS CodeBuild |
+| <img src="https://skillicons.dev/icons?i=postman" width="40" alt="Postman" /> | **Tools & testing** | Visual Studio Code, Postman, GitHub, npm |
 
 
+## <img src="./assets/profile/cloud.svg" width="28" alt="" /> Cloud & DevOps Experience
 
-## 📬 Let's Connect
+- **Infrastructure** · I launch EC2 instances and configure IAM roles and permissions for applications.
+- **Deployment** · I host frontends on Amplify and Vercel and deploy backend services to Elastic Beanstalk and Render.
+- **CI/CD** · I connect GitHub to CodePipeline and use CodeBuild to automate builds before deployment.
+- **Networking** · I configure HTTPS through CloudFront, set allowed origins for CORS and manage environment variables.
+- **Monitoring** · I connect Linux servers to a dashboard through agents and track CPU, memory and disk usage.
+- **Databases** · I configure Atlas network access and connect deployed APIs to MongoDB.
 
-Have an idea, an internship opportunity, or a project in mind? I'd love to hear from you.
+## <img src="./assets/profile/projects.svg" width="28" alt="" /> Featured Projects
 
-**📧 [mfaisalking68@gmail.com](mailto:mfaisalking68@gmail.com)** · **💼 [LinkedIn](https://www.linkedin.com/in/muhammad-faisal-715080338/)** · **🌐 [Portfolio](https://main.d2k5cz6lsvlz9o.amplifyapp.com/)**
+<p align="center">
+<a href="https://main.d1h2a231vh6m10.amplifyapp.com/"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/smart-safar-card.svg" width="32%" alt="Smart Safar — Final Year Project. Our team built a live transit map to help passengers in Faisalabad find buses and plan their trips. Live bus tracking, Route search, Arrival estimates. Next.js Node.js Socket.IO MongoDB AWS" /></picture></a><a href="https://mfaisal-portfolio.vercel.app/"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/portfolio-card.svg" width="32%" alt="Developer Portfolio — Personal Website. My portfolio brings together my projects, technical skills and progress in cloud computing and DevOps. Project showcase, Technical skills, Learning journey. React TanStack Router Vercel" /></picture></a><a href="https://cloud-pulse-beta.vercel.app/"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/cloudpulse-card.svg" width="32%" alt="CloudPulse — Infrastructure Monitoring. CloudPulse brings server health and resource usage into one dashboard with live updates from each host. Live monitoring, Resource metrics, One-command setup. Next.js Node.js Express.js MongoDB Vercel Render" /></picture></a><br />
+<a href="https://main.d1h2a231vh6m10.amplifyapp.com/"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/smart-safar-demo.svg" width="16%" alt="Smart Safar Live Demo" /></picture></a><a href="https://github.com/Mr-M-Faisal/Smart-Public-Transit-Tracking-System"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/smart-safar-source.svg" width="16%" alt="Smart Safar Source Code" /></picture></a><a href="https://mfaisal-portfolio.vercel.app/"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/portfolio-site.svg" width="32%" alt="Developer Portfolio Live Website" /></picture></a><a href="https://cloud-pulse-beta.vercel.app/"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/cloudpulse-demo.svg" width="16%" alt="CloudPulse Live Demo" /></picture></a><a href="https://github.com/Mr-M-Faisal/CloudPulse"><picture><source media="(max-width: 1120px)" srcset="./assets/project-cards/break.svg" /><img src="./assets/project-cards/cloudpulse-source.svg" width="16%" alt="CloudPulse Source Code" /></picture></a><br /><a href="https://main.d1h2a231vh6m10.amplifyapp.com/"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/smart-safar-card.svg" alt="Smart Safar — Final Year Project. Our team built a live transit map to help passengers in Faisalabad find buses and plan their trips. Live bus tracking, Route search, Arrival estimates. Next.js Node.js Socket.IO MongoDB AWS" /></picture></a> <picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/break.svg" alt="" /></picture> <a href="https://main.d1h2a231vh6m10.amplifyapp.com/"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/smart-safar-demo.svg" alt="Smart Safar Live Demo" /></picture></a><a href="https://github.com/Mr-M-Faisal/Smart-Public-Transit-Tracking-System"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/smart-safar-source.svg" alt="Smart Safar Source Code" /></picture></a> <picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/break.svg" alt="" /></picture> <a href="https://mfaisal-portfolio.vercel.app/"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/portfolio-card.svg" alt="Developer Portfolio — Personal Website. My portfolio brings together my projects, technical skills and progress in cloud computing and DevOps. Project showcase, Technical skills, Learning journey. React TanStack Router Vercel" /></picture></a> <picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/break.svg" alt="" /></picture> <a href="https://mfaisal-portfolio.vercel.app/"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/portfolio-site.svg" alt="Developer Portfolio Live Website" /></picture></a> <picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/break.svg" alt="" /></picture> <a href="https://cloud-pulse-beta.vercel.app/"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/cloudpulse-card.svg" alt="CloudPulse — Infrastructure Monitoring. CloudPulse brings server health and resource usage into one dashboard with live updates from each host. Live monitoring, Resource metrics, One-command setup. Next.js Node.js Express.js MongoDB Vercel Render" /></picture></a> <picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/break.svg" alt="" /></picture> <a href="https://cloud-pulse-beta.vercel.app/"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/cloudpulse-demo.svg" alt="CloudPulse Live Demo" /></picture></a><a href="https://github.com/Mr-M-Faisal/CloudPulse"><picture><source media="(min-width: 1121px)" srcset="./assets/project-cards/spacer.svg" /><img src="./assets/project-cards/cloudpulse-source.svg" alt="CloudPulse Source Code" /></picture></a>
+</p>
 
-<img src="./assets/footer.svg?v=2" alt="" width="100%" height="90"/>
+## <img src="./assets/profile/learning.svg" width="28" alt="" /> Currently Learning
+
+<img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" /> <img src="https://skillicons.dev/icons?i=kubernetes" width="40" alt="Kubernetes" /> <img src="https://skillicons.dev/icons?i=githubactions" width="40" alt="GitHub Actions" />
+
+- **Containers** · Packaging applications with Docker and learning Kubernetes fundamentals.
+- **Automation** · Building more advanced CI/CD workflows with GitHub Actions.
+- **Operations** · Managing cloud infrastructure and improving server monitoring and observability.
+
+---
+
+<p align="center"><strong>Open to internships in Cloud Engineering, DevOps and Software Engineering.</strong></p>
